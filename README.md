@@ -1,2 +1,12 @@
-# tick-a-scope
-Tick-a-Scope is a local utility for estimating mechanical watch timing from microphone audio. It does not require an account, server, subscription, external hardware, or internet connection.  To test, allow microphone access, place a mechanical watch close to the iPhone microphone in a quiet room, then start a measurement.  
+# Tick-a-Scope GitHub Pages Site
+
+This folder is ready to publish with GitHub Pages.
+
+Recommended GitHub repository name:
+`tick-a-scope-site`
+
+Use:
+- Support URL: `https://heyitsalexander.github.io/tick-a-scope-site/`
+- Privacy Policy URL: `https://heyitsalexander.github.io/tick-a-scope-site/privacy.html`
+
+Support email: `subscribeme2day@gmail.com`.
